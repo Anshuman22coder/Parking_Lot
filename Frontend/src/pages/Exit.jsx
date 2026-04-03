@@ -16,7 +16,7 @@ const Exit = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:5000/api/parking/exit/initiate",
+        "https://parking-lot-backend-gt1j.onrender.com/api/parking/exit/initiate",
         { ticketId }
       );
       setPaymentData(res.data);
