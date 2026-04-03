@@ -16,6 +16,6 @@ export const createUPIPayment = async (ticketId, amount) => {
   return {
     ticket_details:ticket, // Populate slot and floor details
     paymentId: "PAY_" + Date.now(),
-    upiLink: `upi://pay?pa=test@upi&am=${amount}&tn=Parking-${ticketId}`
+    amount: amount
   };
 };
