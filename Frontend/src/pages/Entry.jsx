@@ -26,7 +26,7 @@ const Entry = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:5000/api/parking/enter",
+        "https://parking-lot-backend-gt1j.onrender.com/api/parking/enter",
         formData
       );
       setTicket(res.data);
